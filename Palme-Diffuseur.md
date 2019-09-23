@@ -12,7 +12,7 @@ The Palme was first produced in 1950, and was even the subject of a talk at the 
 ### Constructing it on Ableton Live
 
 
-Palme ads a distinct tone quality that partially defines the texture produced by the Ondes Martenot. The goal was to put together a software equivalent in some capacity, that can then have other software synths or audio tracks driven through it to acquire the resonance sounds. 
+Palme adds a distinct tone quality that partially defines the texture produced by the Ondes Martenot. The goal was to put together a software equivalent in some capacity, that can then have other software synths or audio tracks driven through it to acquire the resonance sounds. 
 
 This was done using the Resonator effect in Ableton Live. 
 The construction is pretty simple and it takes the bare minimum of Palme's construction details into consideration - namely the frequencies of twelve strings. The resonator also makes it convenient to dial in a dry/wet ratio, giving more control over the output tone.
