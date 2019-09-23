@@ -21,7 +21,7 @@ Ableton's Resonators only support 5 resonant frequencies. This meant that coveri
 
 ### Usage
 
-The Palme effect chain is available at https://github.com/reckoner165/InstructionsUnclear/tree/master/Ableton/Palme
+The Palme effect chain is available at [here](https://github.com/reckoner165/InstructionsUnclear/tree/master/Ableton/Palme)
 
 Stacking multiple of these to get resonance across more than an octave is pretty straightforward - it's a matter of tuning the resonator an octave up or down. 
 
