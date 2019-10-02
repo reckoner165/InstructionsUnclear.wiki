@@ -5,7 +5,8 @@
 </span>
 </div>
 Instructions Unclear is an album by Reckoner/Sumanth Srinivasan/me. 
-Music is meant to be shared. A lot of this album was put together on a computer. And as working with music increasingly becomes working with software, it only makes sense to take the good parts of one and use them in another. 
+
+A lot of this album was put together on a computer. As working with music increasingly becomes working with software, it only makes sense to take the good parts of one and use them in another. 
 
 This repository contains a sizable portion of the code, tools and even samples that were used in the creation of my album Instructions Unclear. This page here will direct you to each of these, as well as explain the rationale behind building some of them.
 
