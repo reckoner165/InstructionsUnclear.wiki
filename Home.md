@@ -4,7 +4,8 @@
 <img src="https://user-images.githubusercontent.com/10532399/65436160-b380dd80-ddef-11e9-9973-71c5a4c8a962.png" height="200">
 </span>
 </div>
-Instructions Unclear is an album by Reckoner/Sumanth Srinivasan/me. You can find the album [here](https://www.acrosspolyethylene.com/instructions-unclear)
+
+Instructions Unclear is an album by Reckoner/Sumanth Srinivasan/me. You can find the album [here](https://www.acrosspolyethylene.com/instructions-unclear)    
 
 A lot of this album was put together on a computer. As working with music increasingly becomes working with software, it only makes sense to take the good parts of one and use them in another. And so, I have gathered some of the things that were built in the process of making the album. 
 
