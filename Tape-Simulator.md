@@ -1,3 +1,7 @@
+_this page is currently a work in progress_
+
+***
+
 This little contraption was born during my ongoing obsession with Nils Frahm and Boards of Canada, and an appreciation for their degraded tape sound. 
 
 A well made tape have certain specific frequency and timbre characteristics. The most prominent of them being: 
