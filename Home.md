@@ -14,6 +14,8 @@ This repository contains a sizable portion of the code, tools and even samples. 
 The material in this repository can be broadly classified into the following: 
 - TidalCycles code for Rhythm Sections
 - Ableton custom effects and Plugin Presets
+  - [Palme Diffuseur](https://github.com/reckoner165/InstructionsUnclear/wiki/Palme-Diffuseur)
+  - [Tape Simulator](https://github.com/reckoner165/InstructionsUnclear/wiki/Tape-Simulator)
 - Selected samples and odd sounds
 
 **This document is currently a work in progress and will grow in size over the coming weeks**
