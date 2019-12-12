@@ -56,4 +56,4 @@ The saturated tape sound with an uptick in the low end can be simulated using th
 
 Both Saturation and EQ can be done to taste. But it's best applying a high compression on the saturated sound to get some of the finer artifacts more audible as well as the degraded low-amplitude sounds deeper in the sample-mix.
 
-This gives you the complete system tape simulator!
+This gives you a tape simulator all put together!
