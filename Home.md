@@ -1,4 +1,4 @@
-# Instructions Unclear - Unclear Instructions
+# Instructions Unclear
 <div align="center">
 <span style="display:inline-block;">
 <img src="https://user-images.githubusercontent.com/10532399/65436160-b380dd80-ddef-11e9-9973-71c5a4c8a962.png" height="200">
