@@ -12,7 +12,7 @@ A lot of this album was put together on a computer. As working with music increa
 This repository contains a sizable portion of the code, tools and even samples. I hope this wiki helps explain what some of these things do, and how to use them. Perhaps you can make some of your own music with this. I would be glad to listen.
 
 The material in this repository can be broadly classified into the following: 
-- TidalCycles code for Rhythm Sections
+- [TidalCycles code for Rhythm Sections](https://github.com/reckoner165/InstructionsUnclear/tree/master/TidalCycles)
 - Ableton custom effects and Plugin Presets
   - [Palme Diffuseur](https://github.com/reckoner165/InstructionsUnclear/wiki/Palme-Diffuseur)
   - [Tape Simulator](https://github.com/reckoner165/InstructionsUnclear/wiki/Tape-Simulator)
